@@ -1,70 +1,77 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Doctor Appointment Booking App
 
-## Available Scripts
+A full-stack web application for booking appointments with doctors. The app displays a list of available doctors, their specialties, and allows users to book appointments via a popup form.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🛠️ Tools & Libraries Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 📦 Backend:
+- **Node.js** – JavaScript runtime for server-side development
+- **Express** – Web framework for Node.js
+- **SQLite3** – Lightweight database engine
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 💻 Frontend:
+- **React** – UI library for building the frontend
+- **react-router-dom** – Client-side routing
+- **react-spinners** – Loading spinners (fallback for deprecated library)
+- **react-icons** – Icon library
+- **reactjs-popup** – For popup-based appointment forms
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Improvements with More Time
 
-### `npm run build`
+If given more time, I would implement the following features:
+- Add **more advanced filters** (e.g., specialty, rating, availability time ranges)
+- Use **Local Storage** to persist form data and filter selections
+- Implement **Login/Logout authentication**
+- Expand the **doctors dataset** (currently using 30) with more entries
+- Add **admin panel** to manage doctors and appointments
+- Implement **pagination or infinite scroll** for improved scalability
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+> ✅ *Note:* A **city filter is already implemented** and working in the current version.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🧠 Challenges Faced & Solutions
 
-### `npm run eject`
+### 🔧 Dependency Issues
+Some libraries (like `react-loader-spinner`) were incompatible with the latest React version. To overcome this, I switched to **`react-spinners`**, which is well-maintained and easy to integrate.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 🔄 Routing Updates
+The older `<Switch>` component is deprecated in `react-router-dom`. I updated the codebase to use **`<Routes>` and `<Route>`**, following v6+ syntax.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 🗃️ Data Insertion into SQLite3
+Initially, I used multiple `INSERT` statements manually, which was time-consuming. Later, I learned and switched to the **`.read` command** in the terminal to batch-load doctor data efficiently into the database.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📁 Project Structure (Optional Section)
 
-## Learn More
+```
+backend/
+├── server.js
+├── routes/
+└── data/doctors.db
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+frontend/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   └── App.jsx
+└── public/
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 💬 Feedback
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Feel free to raise an issue or submit a pull request if you find any improvements or bugs.
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 📜 License
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is for learning and demonstration purposes.
