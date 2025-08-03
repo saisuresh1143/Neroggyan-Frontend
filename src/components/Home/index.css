@@ -1,0 +1,98 @@
+.home-doctors{
+    padding-left: 0px;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 25px;
+    padding-top: 17px;
+    padding-bottom: 17px;
+}
+
+.home-filter-container{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+.location-filter{
+    margin-bottom: 6px;
+    padding: 7px 13px 7px 13px;
+    border-radius: 4px;
+    outline: none;
+}
+.search-filter{
+    margin-top: 6px;
+    padding: 7px 13px 7px 13px;
+    border-radius: 4px;
+    outline: none;
+    border: 1px solid #555555;
+}
+
+@media all and (min-width: 768px) {
+    .home-filter-container{
+        flex-direction: row;
+        justify-content: flex-end;
+        align-items: center;
+    }
+    .location-filter{
+        width: 13%;
+        margin-right: 10px;
+        margin-bottom: 0px;
+    }
+    .search-filter{
+        width: 25%;
+        margin-left: 10px;
+        margin-top: 0px;
+    }
+}
+
+
+.home-loader-container{
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-failure-container{
+  height: 88vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.home-failure-image{
+  width: 75%;
+  margin-bottom: 15px;
+}
+.home-failure-text{
+  text-align: center;
+  color: #5f5f5f;
+  font-size: 14px;
+  margin: 0px;
+  margin-bottom: 13px;
+}
+.home-failure-button{
+  background-color: #323ea8;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  padding: 6px 10px 6px 10px;
+  border-radius: 3px;
+}
+@media all and (min-width: 768px) {
+  .home-failure-image{
+    max-width: 500px;
+    margin-bottom: 15px;
+  }
+  .home-failure-text{
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  .home-failure-button{
+    font-size: 16px;
+    padding: 10px 14px 10px 14px;
+  }
+}

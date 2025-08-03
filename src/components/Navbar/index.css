@@ -1,0 +1,17 @@
+.navbar{
+    background-color: rgb(11, 145, 171);
+    padding: 15px 20px 15px 20px;
+}
+@media all and (min-width: 768px) {
+    .navbar{
+        padding: 20px 25px 20px 25px;
+    }
+}
+.navbar-logo{
+    width: 100px;
+}
+@media all and (min-width: 768px) {
+    .navbar-logo{
+        width: 150px;
+    }
+}
